@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Randa Fathy — Senior Frontend Developer</title>
+  <meta name="description" content="Randa Fathy is a Senior Frontend Developer with over 10 years of experience building scalable healthcare and enterprise applications with Vue.js, Nuxt.js, TypeScript, and Playwright.">
+  <meta name="author" content="Randa Fathy">
+  <link rel="canonical" href="https://rfathy.github.io/portfolio/">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Randa Fathy — Portfolio">
+  <meta property="og:title" content="Randa Fathy — Senior Frontend Developer">
+  <meta property="og:description" content="Over 10 years of experience building scalable healthcare and enterprise applications with Vue.js, Nuxt.js, TypeScript, and Playwright.">
+  <meta property="og:url" content="https://rfathy.github.io/portfolio/">
+  <meta property="og:image" content="https://rfathy.github.io/portfolio/assets/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Randa Fathy — Senior Frontend Developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Randa Fathy — Senior Frontend Developer">
+  <meta name="twitter:description" content="Over 10 years of experience building scalable healthcare and enterprise applications with Vue.js, Nuxt.js, TypeScript, and Playwright.">
+  <meta name="twitter:image" content="https://rfathy.github.io/portfolio/assets/images/og-cover.png">
+
+  <meta name="theme-color" content="#F7F4EE" id="theme-color">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+
+  <!-- Set the saved theme before the stylesheet loads to prevent a flash of the wrong theme. -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rf-portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (error) {
+        /* localStorage can be unavailable in privacy-restricted contexts. */
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Randa Fathy",
+      "jobTitle": "Senior Frontend Developer",
+      "url": "https://rfathy.github.io/portfolio/",
+      "email": "mailto:ran.fathy@gmail.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/rfathy",
+        "https://github.com/rfathy"
+      ],
+      "knowsAbout": [
+        "Vue.js",
+        "Nuxt.js",
+        "JavaScript",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "Vuex",
+        "Pinia",
+        "Playwright",
+        "Frontend Architecture",
+        "Atomic Design",
+        "REST API Integration"
+      ]
+    }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Randa Fathy — back to top">
+        <span class="brand__mark" aria-hidden="true">RF</span>
+        <span class="brand__name">Randa Fathy</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home" data-nav-link aria-current="location">Home</a></li>
+          <li><a class="nav-link" href="#about" data-nav-link>About</a></li>
+          <li><a class="nav-link" href="#skills" data-nav-link>Skills</a></li>
+          <li><a class="nav-link" href="#projects" data-nav-link>Projects</a></li>
+          <li><a class="nav-link" href="#contact" data-nav-link>Contact</a></li>
+        </ul>
+
+        <div class="nav-panel__footer">
+          <a class="btn btn--primary btn--block" href="./documents/Randa-Fathy-Senior-Frontend-Developer-CV.pdf" download>
+            Download CV
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 14.5V16h12v-1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <ul class="social-list social-list--compact" aria-label="Professional profiles">
+            <li>
+              <a class="social-link" href="https://www.linkedin.com/in/rfathy" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A1.97 1.97 0 1 0 5.25 6.94 1.97 1.97 0 0 0 5.25 3ZM20.44 13.56c0-3.42-1.83-5.01-4.27-5.01a3.69 3.69 0 0 0-3.33 1.84h-.05V8.5H9.5V20h3.38v-5.69c0-1.5.28-2.96 2.15-2.96 1.84 0 1.87 1.72 1.87 3.06V20h3.54v-6.44Z" fill="currentColor"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://github.com/rfathy" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.75a9.25 9.25 0 0 0-2.92 18.03c.46.08.63-.2.63-.44v-1.72c-2.56.56-3.1-1.08-3.1-1.08-.42-1.06-1.02-1.34-1.02-1.34-.84-.57.06-.56.06-.56.93.07 1.41.95 1.41.95.83 1.41 2.17 1 2.7.77.08-.6.32-1 .59-1.24-2.05-.23-4.2-1.02-4.2-4.53 0-1 .36-1.82.95-2.46-.1-.23-.41-1.16.09-2.42 0 0 .77-.25 2.52.95a8.74 8.74 0 0 1 4.58 0c1.75-1.2 2.52-.95 2.52-.95.5 1.26.19 2.19.09 2.42.59.64.95 1.46.95 2.46 0 3.52-2.16 4.3-4.22 4.53.33.29.62.85.62 1.72v2.55c0 .24.17.52.64.44A9.25 9.25 0 0 0 12 2.75Z" fill="currentColor"/></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Dark theme" title="Switch to dark theme" data-theme-toggle>
+          <span class="theme-switch__track" aria-hidden="true">
+            <span class="theme-switch__icon theme-switch__icon--sun">
+              <svg class="icon" viewBox="0 0 20 20" focusable="false"><circle cx="10" cy="10" r="3.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v1.75M10 16.25V18M2 10h1.75M16.25 10H18M4.34 4.34l1.24 1.24M14.42 14.42l1.24 1.24M15.66 4.34l-1.24 1.24M5.58 14.42l-1.24 1.24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <span class="theme-switch__icon theme-switch__icon--moon">
+              <svg class="icon" viewBox="0 0 20 20" focusable="false"><path d="M16.2 12.16A6.5 6.5 0 0 1 7.84 3.8a6.5 6.5 0 1 0 8.36 8.36Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="theme-switch__thumb"></span>
+          </span>
+        </button>
+
+        <a class="btn btn--outline btn--sm header__cv" href="./documents/Randa-Fathy-Senior-Frontend-Developer-CV.pdf" download>
+          Download CV
+          <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 14.5V16h12v-1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-nav-toggle>
+          <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ============================================================
+         HERO
+    ============================================================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Senior Frontend Developer
+          </p>
+
+          <h1 class="hero__title" id="hero-title">Randa <span class="hero__title-accent">Fathy</span></h1>
+
+          <p class="hero__tagline">Building scalable digital experiences with Vue.js, Nuxt.js &amp; TypeScript.</p>
+
+          <p class="hero__description">With over 10 years of experience, I turn complex business requirements into maintainable, performant, and intuitive web applications.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">
+              Explore my work
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m0 0-4-4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--secondary" href="./documents/Randa-Fathy-Senior-Frontend-Developer-CV.pdf" download>
+              Download CV
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 14.5V16h12v-1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <ul class="social-list" aria-label="Professional profiles">
+              <li>
+                <a class="social-link" href="https://www.linkedin.com/in/rfathy" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A1.97 1.97 0 1 0 5.25 6.94 1.97 1.97 0 0 0 5.25 3ZM20.44 13.56c0-3.42-1.83-5.01-4.27-5.01a3.69 3.69 0 0 0-3.33 1.84h-.05V8.5H9.5V20h3.38v-5.69c0-1.5.28-2.96 2.15-2.96 1.84 0 1.87 1.72 1.87 3.06V20h3.54v-6.44Z" fill="currentColor"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://github.com/rfathy" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.75a9.25 9.25 0 0 0-2.92 18.03c.46.08.63-.2.63-.44v-1.72c-2.56.56-3.1-1.08-3.1-1.08-.42-1.06-1.02-1.34-1.02-1.34-.84-.57.06-.56.06-.56.93.07 1.41.95 1.41.95.83 1.41 2.17 1 2.7.77.08-.6.32-1 .59-1.24-2.05-.23-4.2-1.02-4.2-4.53 0-1 .36-1.82.95-2.46-.1-.23-.41-1.16.09-2.42 0 0 .77-.25 2.52.95a8.74 8.74 0 0 1 4.58 0c1.75-1.2 2.52-.95 2.52-.95.5 1.26.19 2.19.09 2.42.59.64.95 1.46.95 2.46 0 3.52-2.16 4.3-4.22 4.53.33.29.62.85.62 1.72v2.55c0 .24.17.52.64.44A9.25 9.25 0 0 0 12 2.75Z" fill="currentColor"/></svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+            </ul>
+            <!-- <p class="hero__current">Currently at <strong>Andalusia Group</strong></p> -->
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-labelledby="profile-card-title">
+          <div class="profile-card__header">
+            <span class="profile-card__monogram" aria-hidden="true">RF</span>
+            <div>
+              <p class="profile-card__label" id="profile-card-title">Profile</p>
+              <p class="profile-card__role">Senior UI / Frontend Developer</p>
+            </div>
+          </div>
+
+          <dl class="profile-card__stats">
+            <div class="profile-card__stat">
+              <dt>Experience</dt>
+              <dd>10+ <span>years</span></dd>
+            </div>
+            <div class="profile-card__stat">
+              <dt>Vue.js</dt>
+              <dd>6 <span>years</span></dd>
+            </div>
+            <div class="profile-card__stat">
+              <dt>Nuxt.js</dt>
+              <dd>2 <span>years</span></dd>
+            </div>
+          </dl>
+
+          <div class="profile-card__stack" aria-label="Core technologies">
+            <span>Vue.js</span>
+            <span>Nuxt.js</span>
+            <span>TypeScript</span>
+            <span>Playwright</span>
+          </div>
+
+          <p class="profile-card__note">Healthcare · Enterprise · Component systems</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow__index">01</span> About</p>
+          <h2 class="section-title" id="about-title">I build interfaces that hold up in production.</h2>
+          <p class="section-intro">A decade of frontend work across healthcare, booking, recruitment, and enterprise products — with a focus on architecture, consistency, and the details users feel.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Over the past ten years, I have built web applications that support real operations — from hospital and outpatient clinic systems to patient booking platforms, conference websites, and internal business tools. My work sits between product requirements and frontend architecture: understanding the workflow, shaping the component system, and delivering interfaces that remain consistent as the product grows.</p>
+            <p>Since 2019, I have been a Senior UI / Frontend Developer at Andalusia Group, working with Vue.js, Nuxt.js, TypeScript, and SCSS. I translate Figma designs into responsive interfaces, integrate REST APIs with Vuex and Pinia, and maintain Playwright end-to-end tests for critical flows. I also mentor junior developers, review code, and collaborate closely with designers, backend engineers, QA, and product owners.</p>
+            <p>I started in 2011 as a UI Developer and Content Manager at WayPart, building responsive, cross-browser interfaces for an industrial parts directory. That early focus on structure, content, and maintainable frontend code still shapes how I approach product work today.</p>
+
+            <p class="about-statement">Good frontend work is not just what the screen looks like. It is how reliably it behaves when the product, the data, and the team grow.</p>
+          </div>
+
+          <aside class="about-panel" aria-labelledby="background-title">
+            <h3 class="about-panel__title" id="background-title">Background</h3>
+            <dl class="fact-list">
+              <div class="fact-list__item">
+                <dt>Experience</dt>
+                <dd>10+ years in frontend development</dd>
+              </div>
+              <div class="fact-list__item">
+                <dt>Current role</dt>
+                <dd>Senior UI / Frontend Developer<br><span>Andalusia Group · 2019–Present</span></dd>
+              </div>
+              <div class="fact-list__item">
+                <dt>Earlier role</dt>
+                <dd>UI Developer / Content Manager<br><span>WayPart, Inc. · 2011–2016</span></dd>
+              </div>
+              <div class="fact-list__item">
+                <dt>Education</dt>
+                <dd>Diploma in Computer Science<br><span>AASTMT · 2014</span></dd>
+              </div>
+              <div class="fact-list__item">
+                <dt>Also</dt>
+                <dd>B.Sc. in English Literature · 2006</dd>
+              </div>
+              <div class="fact-list__item">
+                <dt>Languages</dt>
+                <dd>Arabic · English · Turkish</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+    ============================================================= -->
+    <section class="section section--surface" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow__index">02</span> Skills</p>
+          <h2 class="section-title" id="skills-title">A practical toolkit for complex products.</h2>
+          <p class="section-intro">The technologies and working practices I use to design, build, integrate, and test production frontends.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-card--frontend">
+            <div class="skill-card__head">
+              <span class="skill-card__number" aria-hidden="true">01</span>
+              <h3 class="skill-card__title">Frontend Development</h3>
+            </div>
+            <p class="skill-card__note">My primary production stack.</p>
+            <ul class="tag-list" aria-label="Frontend development skills">
+              <li class="tag tag--accent">Vue.js</li>
+              <li class="tag tag--accent">Nuxt.js</li>
+              <li class="tag tag--accent">JavaScript</li>
+              <li class="tag tag--accent">TypeScript</li>
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">SCSS</li>
+              <li class="tag">AngularJS</li>
+              <li class="tag">jQuery</li>
+              <li class="tag">Kendo UI</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--state">
+            <div class="skill-card__head">
+              <span class="skill-card__number" aria-hidden="true">02</span>
+              <h3 class="skill-card__title">State Management</h3>
+            </div>
+            <p class="skill-card__note">Predictable data flow across application features.</p>
+            <ul class="tag-list" aria-label="State management skills">
+              <li class="tag tag--accent">Vuex</li>
+              <li class="tag tag--accent">Pinia</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--testing">
+            <div class="skill-card__head">
+              <span class="skill-card__number" aria-hidden="true">03</span>
+              <h3 class="skill-card__title">Testing</h3>
+            </div>
+            <p class="skill-card__note">Protecting critical user flows.</p>
+            <ul class="tag-list" aria-label="Testing skills">
+              <li class="tag tag--accent">Playwright</li>
+              <li class="tag">End-to-End (E2E)</li>
+              <li class="tag">Unit Testing</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--tools">
+            <div class="skill-card__head">
+              <span class="skill-card__number" aria-hidden="true">04</span>
+              <h3 class="skill-card__title">Tools &amp; Workflow</h3>
+            </div>
+            <p class="skill-card__note">Day-to-day delivery and collaboration.</p>
+            <ul class="tag-list" aria-label="Tools and workflow skills">
+              <li class="tag">Git</li>
+              <li class="tag">Azure DevOps / TFS</li>
+              <li class="tag">npm</li>
+              <li class="tag">Figma</li>
+              <li class="tag">Photoshop</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--practices">
+            <div class="skill-card__head">
+              <span class="skill-card__number" aria-hidden="true">05</span>
+              <h3 class="skill-card__title">Engineering Practices</h3>
+            </div>
+            <p class="skill-card__note">How I keep interfaces maintainable.</p>
+            <ul class="tag-list" aria-label="Engineering practices">
+              <li class="tag">Atomic Design</li>
+              <li class="tag">Component Architecture</li>
+              <li class="tag">REST API Integration</li>
+              <li class="tag">Responsive Design</li>
+              <li class="tag">Performance Optimization</li>
+              <li class="tag">Cross-Browser Compatibility</li>
+              <li class="tag">Accessibility Best Practices</li>
+              <li class="tag">Agile / Scrum</li>
+              <li class="tag">Mentoring &amp; Code Review</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+    ============================================================= -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow__index">03</span> Selected Work</p>
+          <h2 class="section-title" id="projects-title">Projects built for real operations.</h2>
+          <p class="section-intro">A selection of healthcare, enterprise, and business applications I have contributed to. Live sites open in a new tab; proprietary products are noted where source code cannot be shared.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <article class="project project--featured">
+            <div class="project__media">
+              <div class="project-placeholder project-placeholder--internal" role="img" aria-label="Abstract visual for the confidential Healthcare Management Systems internal platform. No product screenshot is shown.">
+                <span class="project-placeholder__watermark" aria-hidden="true">01</span>
+                <div class="project-placeholder__center project-placeholder__center--internal" aria-hidden="true">
+                  <div class="internal-preview">
+                    <span class="internal-preview__rail"></span>
+                    <div class="internal-preview__content">
+                      <span class="internal-preview__heading"></span>
+                      <span class="internal-preview__subheading"></span>
+                      <div class="internal-preview__tiles"><span class="internal-preview__tile"></span><span class="internal-preview__tile"></span><span class="internal-preview__tile"></span></div>
+                      <span class="internal-preview__row"></span>
+                      <span class="internal-preview__row"></span>
+                    </div>
+                  </div>
+                  <span class="project-placeholder__label">Internal platform</span>
+                  <span class="project-placeholder__hint">Product interface not shown</span>
+                </div>
+                <div class="project-placeholder__meta" aria-hidden="true">
+                  <span>Healthcare systems</span>
+                  <span>Confidential</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project__body">
+              <div class="project__meta">
+                <p class="project__category">Healthcare systems</p>
+                <span class="project__index" aria-hidden="true">01</span>
+              </div>
+              <h3 class="project__title">Healthcare Management Systems</h3>
+              <p class="project__desc">Internal systems supporting hospital and outpatient clinic operations, built around complex clinical and administrative workflows.</p>
+
+              <ul class="tag-list tag-list--sm" aria-label="Technologies used">
+                <li class="tag">Vue.js</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Vuex</li>
+                <li class="tag">Pinia</li>
+                <li class="tag">Playwright</li>
+              </ul>
+
+              <div class="project__actions">
+                <span class="project__note">
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="4" y="9" width="12" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6.75a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                  Proprietary source
+                </span>
+              </div>
+
+              <details class="project__details">
+                <summary class="project__summary">
+                  <span class="project__summary-label">Project details</span>
+                  <span class="project__summary-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="project__details-body">
+                  <div class="project__detail">
+                    <h4>My contribution</h4>
+                    <p>Developed and maintained responsive interfaces for hospital and outpatient clinic systems. Built reusable components, managed application state with Vuex and Pinia, integrated backend services, and maintained Playwright end-to-end tests.</p>
+                  </div>
+                  <div class="project__detail">
+                    <h4>Key highlights</h4>
+                    <ul class="bullet-list">
+                      <li>Complex healthcare workflows</li>
+                      <li>Frontend architecture and reusable components</li>
+                      <li>State management with Vuex and Pinia</li>
+                      <li>End-to-end testing with Playwright</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project">
+            <div class="project__media">
+              <img class="project__image" src="./assets/images/projects/booking.png" alt="Andalusia Hospitals appointment booking screen showing doctor, hospital, and available time slots" loading="lazy" decoding="async">
+            </div>
+
+            <div class="project__body">
+              <div class="project__meta">
+                <p class="project__category">Patient experience</p>
+                <span class="project__index" aria-hidden="true">02</span>
+              </div>
+              <h3 class="project__title">Patient Booking Platform</h3>
+              <p class="project__desc">Online patient booking for Andalusia Hospitals, connecting patients with available appointments through a clear, responsive interface.</p>
+
+              <ul class="tag-list tag-list--sm" aria-label="Technologies used">
+                <li class="tag">Nuxt.js</li>
+                <li class="tag">Vue.js</li>
+                <li class="tag">REST APIs</li>
+              </ul>
+
+              <div class="project__actions">
+                <a class="text-link" href="https://andalusiaegypt.com" target="_blank" rel="noopener noreferrer">
+                  Visit live site
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 13 13 7m0 0H8.5M13 7v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="sr-only">(opens in a new tab)</span>
+                </a>
+              </div>
+
+              <details class="project__details">
+                <summary class="project__summary">
+                  <span class="project__summary-label">Project details</span>
+                  <span class="project__summary-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="project__details-body">
+                  <div class="project__detail">
+                    <h4>My contribution</h4>
+                    <p>Built the patient-facing booking experience with Nuxt.js and Vue.js, integrated REST APIs, and implemented responsive interfaces designed to keep the booking path simple.</p>
+                  </div>
+                  <div class="project__detail">
+                    <h4>Key highlights</h4>
+                    <ul class="bullet-list">
+                      <li>Patient booking experience</li>
+                      <li>REST API integration</li>
+                      <li>Responsive interfaces</li>
+                      <li>User-friendly booking workflows</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project">
+            <div class="project__media">
+              <div class="project-placeholder project-placeholder--internal" role="img" aria-label="Abstract visual for the confidential Conference Dashboard internal platform. No product screenshot is shown.">
+                <span class="project-placeholder__watermark" aria-hidden="true">03</span>
+                <div class="project-placeholder__center project-placeholder__center--internal" aria-hidden="true">
+                  <div class="internal-preview">
+                    <span class="internal-preview__rail"></span>
+                    <div class="internal-preview__content">
+                      <span class="internal-preview__heading"></span>
+                      <span class="internal-preview__subheading"></span>
+                      <div class="internal-preview__tiles"><span class="internal-preview__tile"></span><span class="internal-preview__tile"></span><span class="internal-preview__tile"></span></div>
+                      <span class="internal-preview__row"></span>
+                      <span class="internal-preview__row"></span>
+                    </div>
+                  </div>
+                  <span class="project-placeholder__label">Internal platform</span>
+                  <span class="project-placeholder__hint">Product interface not shown</span>
+                </div>
+                <div class="project-placeholder__meta" aria-hidden="true">
+                  <span>Internal tools</span>
+                  <span>Confidential</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project__body">
+              <div class="project__meta">
+                <p class="project__category">Internal tools</p>
+                <span class="project__index" aria-hidden="true">03</span>
+              </div>
+              <h3 class="project__title">Conference Dashboard</h3>
+              <p class="project__desc">A dashboard for creating and managing multiple conference websites from one consistent workspace.</p>
+
+              <ul class="tag-list tag-list--sm" aria-label="Technologies used">
+                <li class="tag">Nuxt.js</li>
+                <li class="tag">Vue.js</li>
+              </ul>
+
+              <div class="project__actions">
+                <span class="project__note">
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="4" y="9" width="12" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6.75a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                  Proprietary source
+                </span>
+              </div>
+
+              <details class="project__details">
+                <summary class="project__summary">
+                  <span class="project__summary-label">Project details</span>
+                  <span class="project__summary-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="project__details-body">
+                  <div class="project__detail">
+                    <h4>My contribution</h4>
+                    <p>Developed the dashboard interface with Nuxt.js and Vue.js, focusing on reusable frontend components and a consistent experience for managing multiple conference websites.</p>
+                  </div>
+                  <div class="project__detail">
+                    <h4>Key highlights</h4>
+                    <ul class="bullet-list">
+                      <li>Dashboard development</li>
+                      <li>Multi-website management</li>
+                      <li>Reusable frontend components</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project">
+            <div class="project__media">
+              <img class="project__image" src="./assets/images/projects/career.png" alt="Andalusia People recruitment website showing job search and open vacancies" loading="lazy" decoding="async">
+            </div>
+
+            <div class="project__body">
+              <div class="project__meta">
+                <p class="project__category">Recruitment</p>
+                <span class="project__index" aria-hidden="true">04</span>
+              </div>
+              <h3 class="project__title">Career Finder</h3>
+              <p class="project__desc">A career portal supporting job seekers throughout the recruitment process with clear, accessible interfaces at every stage.</p>
+
+              <ul class="tag-list tag-list--sm" aria-label="Technologies used">
+                <li class="tag">Nuxt.js</li>
+                <li class="tag">Vue.js</li>
+              </ul>
+
+              <div class="project__actions">
+                <a class="text-link" href="https://people.andalusiagroup.net" target="_blank" rel="noopener noreferrer">
+                  Visit live site
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 13 13 7m0 0H8.5M13 7v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="sr-only">(opens in a new tab)</span>
+                </a>
+              </div>
+
+              <details class="project__details">
+                <summary class="project__summary">
+                  <span class="project__summary-label">Project details</span>
+                  <span class="project__summary-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="project__details-body">
+                  <div class="project__detail">
+                    <h4>My contribution</h4>
+                    <p>Developed user-facing interfaces for the recruitment workflow and built responsive, reusable frontend components with Nuxt.js and Vue.js.</p>
+                  </div>
+                  <div class="project__detail">
+                    <h4>Key highlights</h4>
+                    <ul class="bullet-list">
+                      <li>Recruitment workflows</li>
+                      <li>User-facing interfaces</li>
+                      <li>Business application development</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="project">
+            <div class="project__media">
+              <img class="project__image" src="./assets/images/projects/techno.png" alt="Andalusia Techno Medical Services website showing medical equipment delivery and product search" loading="lazy" decoding="async">
+            </div>
+
+            <div class="project__body">
+              <div class="project__meta">
+                <p class="project__category">Corporate website</p>
+                <span class="project__index" aria-hidden="true">05</span>
+              </div>
+              <h3 class="project__title">Techno Medical Services</h3>
+              <p class="project__desc">A corporate website showcasing advanced medical supplies and regional distribution services through a clear, responsive experience.</p>
+
+              <ul class="tag-list tag-list--sm" aria-label="Technologies used">
+                <li class="tag">Nuxt.js</li>
+                <li class="tag">Vue.js</li>
+              </ul>
+
+              <div class="project__actions">
+                <a class="text-link" href="https://ats.andalusiagroup.net" target="_blank" rel="noopener noreferrer">
+                  Visit live site
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 13 13 7m0 0H8.5M13 7v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="sr-only">(opens in a new tab)</span>
+                </a>
+              </div>
+
+              <details class="project__details">
+                <summary class="project__summary">
+                  <span class="project__summary-label">Project details</span>
+                  <span class="project__summary-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="project__details-body">
+                  <div class="project__detail">
+                    <h4>My contribution</h4>
+                    <p>Developed the corporate website with Nuxt.js and Vue.js, implementing responsive layouts and reusable sections for medical supplies and distribution information.</p>
+                  </div>
+                  <div class="project__detail">
+                    <h4>Key highlights</h4>
+                    <ul class="bullet-list">
+                      <li>Corporate web presence</li>
+                      <li>Responsive layouts</li>
+                      <li>Reusable content sections</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 06 -->
+          <article class="project project--wide">
+            <div class="project__media">
+              <img class="project__image" src="./assets/images/projects/ahbs.png" alt="Andalusia Business Solutions homepage featuring a Dotcare healthcare management dashboard" loading="lazy" decoding="async">
+            </div>
+
+            <div class="project__body">
+              <div class="project__meta">
+                <p class="project__category">Sales operations</p>
+                <span class="project__index" aria-hidden="true">06</span>
+              </div>
+              <h3 class="project__title">AHBS</h3>
+              <p class="project__desc">An internal sales portal integrated with the Dotcare healthcare system, supporting sales workflows in a connected healthcare environment.</p>
+
+              <ul class="tag-list tag-list--sm" aria-label="Technologies used">
+                <li class="tag">Nuxt.js</li>
+                <li class="tag">Vue.js</li>
+              </ul>
+
+              <div class="project__actions">
+                <a class="text-link" href="https://ahbs.care" target="_blank" rel="noopener noreferrer">
+                  Visit live site
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 13 13 7m0 0H8.5M13 7v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="sr-only">(opens in a new tab)</span>
+                </a>
+              </div>
+
+              <details class="project__details">
+                <summary class="project__summary">
+                  <span class="project__summary-label">Project details</span>
+                  <span class="project__summary-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="project__details-body">
+                  <div class="project__detail">
+                    <h4>My contribution</h4>
+                    <p>Developed the portal interface with Nuxt.js and Vue.js and worked within the existing healthcare system integration to support internal sales operations.</p>
+                  </div>
+                  <div class="project__detail">
+                    <h4>Key highlights</h4>
+                    <ul class="bullet-list">
+                      <li>Internal sales portal</li>
+                      <li>Dotcare healthcare system integration</li>
+                      <li>Business application development</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ENGINEERING APPROACH
+    ============================================================= -->
+    <section class="section section--surface" id="approach" aria-labelledby="approach-title">
+      <div class="container approach-layout">
+        <div class="approach-intro">
+          <p class="eyebrow"><span class="eyebrow__index">04</span> Approach</p>
+          <h2 class="section-title" id="approach-title">How I move from requirements to a reliable interface.</h2>
+          <p class="section-intro">A practical process shaped by long-lived products, cross-functional teams, and healthcare workflows where clarity matters.</p>
+        </div>
+
+        <ol class="approach-list">
+          <li class="approach-item">
+            <span class="approach-item__number" aria-hidden="true">01</span>
+            <div>
+              <h3 class="approach-item__title">Start with the workflow</h3>
+              <p>Before choosing components, I map the user journey and the business rules behind it. That keeps the interface aligned with how the product actually works.</p>
+            </div>
+          </li>
+          <li class="approach-item">
+            <span class="approach-item__number" aria-hidden="true">02</span>
+            <div>
+              <h3 class="approach-item__title">Design the system, then the screen</h3>
+              <p>I break the UI into reusable pieces using Atomic Design, define states and patterns, and keep spacing, typography, and behavior consistent as features grow.</p>
+            </div>
+          </li>
+          <li class="approach-item">
+            <span class="approach-item__number" aria-hidden="true">03</span>
+            <div>
+              <h3 class="approach-item__title">Make data flow predictable</h3>
+              <p>I integrate REST APIs and structure state with Vuex or Pinia so loading, error, and edge cases are handled deliberately — not patched in later.</p>
+            </div>
+          </li>
+          <li class="approach-item">
+            <span class="approach-item__number" aria-hidden="true">04</span>
+            <div>
+              <h3 class="approach-item__title">Build for real devices and browsers</h3>
+              <p>Responsive layouts, performance, and cross-browser checks are part of the build. A Figma design is the starting point, not the finish line.</p>
+            </div>
+          </li>
+          <li class="approach-item">
+            <span class="approach-item__number" aria-hidden="true">05</span>
+            <div>
+              <h3 class="approach-item__title">Test, review, and share</h3>
+              <p>Playwright end-to-end tests protect critical flows. Code reviews and mentoring keep the team's standards visible and the codebase easier to change.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================= -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-card__intro">
+            <p class="eyebrow"><span class="eyebrow__index">05</span> Contact</p>
+            <h2 class="section-title" id="contact-title">Let's build something that works.</h2>
+            <p class="section-intro">For senior frontend roles, product teams, or freelance collaborations, email is the fastest way to reach me. I am happy to talk through the problem, the constraints, and the right interface.</p>
+          </div>
+
+          <div class="contact-card__actions">
+            <a class="contact-email" href="mailto:ran.fathy@gmail.com">
+              <span class="contact-email__label">Email</span>
+              <span class="contact-email__address">
+                ran.fathy@gmail.com
+                <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m0 0-4-4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+
+            <div class="contact-links">
+              <a class="contact-link" href="https://www.linkedin.com/in/rfathy" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A1.97 1.97 0 1 0 5.25 6.94 1.97 1.97 0 0 0 5.25 3ZM20.44 13.56c0-3.42-1.83-5.01-4.27-5.01a3.69 3.69 0 0 0-3.33 1.84h-.05V8.5H9.5V20h3.38v-5.69c0-1.5.28-2.96 2.15-2.96 1.84 0 1.87 1.72 1.87 3.06V20h3.54v-6.44Z" fill="currentColor"/></svg>
+                LinkedIn
+              </a>
+              <a class="contact-link" href="https://github.com/rfathy" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.75a9.25 9.25 0 0 0-2.92 18.03c.46.08.63-.2.63-.44v-1.72c-2.56.56-3.1-1.08-3.1-1.08-.42-1.06-1.02-1.34-1.02-1.34-.84-.57.06-.56.06-.56.93.07 1.41.95 1.41.95.83 1.41 2.17 1 2.7.77.08-.6.32-1 .59-1.24-2.05-.23-4.2-1.02-4.2-4.53 0-1 .36-1.82.95-2.46-.1-.23-.41-1.16.09-2.42 0 0 .77-.25 2.52.95a8.74 8.74 0 0 1 4.58 0c1.75-1.2 2.52-.95 2.52-.95.5 1.26.19 2.19.09 2.42.59.64.95 1.46.95 2.46 0 3.52-2.16 4.3-4.22 4.53.33.29.62.85.62 1.72v2.55c0 .24.17.52.64.44A9.25 9.25 0 0 0 12 2.75Z" fill="currentColor"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">RF</span>
+        <div>
+          <p class="footer__name">Randa Fathy</p>
+          <p class="footer__role">Senior Frontend Developer</p>
+        </div>
+      </div>
+
+      <ul class="footer__links" aria-label="Footer links">
+        <li><a href="https://www.linkedin.com/in/rfathy" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/rfathy" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="mailto:ran.fathy@gmail.com">Email</a></li>
+      </ul>
+
+      <p class="footer__copy">© <span data-year>2026</span> Randa Fathy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <p class="sr-only" aria-live="polite" id="theme-status"></p>
+
+  <script src="./js/projects.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
