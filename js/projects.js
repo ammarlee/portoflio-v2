@@ -1,5 +1,5 @@
 /* ============================================================
-   Randa Fathy — Portfolio
+   Yousef Ammar — Portfolio
    Project detail disclosures.
 
    The project details use native <details> elements, so they

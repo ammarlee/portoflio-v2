@@ -1,5 +1,5 @@
 /* ============================================================
-   Randa Fathy — Portfolio
+   Yousef Ammar — Portfolio
    Theme switching, navigation, scroll state, and footer year.
    ============================================================ */
 
@@ -7,7 +7,7 @@
   'use strict';
 
   var root = document.documentElement;
-  var themeKey = 'rf-portfolio-theme';
+  var themeKey = 'ya-portfolio-theme';
   var themeToggle = document.querySelector('[data-theme-toggle]');
   var themeColor = document.getElementById('theme-color');
   var themeStatus = document.getElementById('theme-status');

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rfathy.github.io/portfolio/sitemap.xml
+Sitemap: https://ammarlee.github.io/portoflio-v2/sitemap.xml

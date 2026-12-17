@@ -11,8 +11,8 @@ The project gallery currently uses designed CSS placeholders so the layout works
 ```html
 <img
   class="project__image"
-  src="./assets/images/projects/healthcare-management.webp"
-  alt="Healthcare Management Systems interface preview"
+  src="./assets/images/projects/fanclb.webp"
+  alt="FanCLB platform interface preview"
   width="1600"
   height="1000"
   loading="lazy"
@@ -25,11 +25,11 @@ The project gallery currently uses designed CSS placeholders so the layout works
 
 | Project | File name |
 | --- | --- |
-| Healthcare Management Systems | `healthcare-management.webp` |
-| Patient Booking Platform | `patient-booking.webp` |
-| Conference Dashboard | `conference-dashboard.webp` |
-| Career Finder | `career-finder.webp` |
-| Techno Medical Services | `techno-medical.webp` |
-| AHBS | `ahbs.webp` |
+| FanCLB Platform | `fanclb.webp` |
+| Multi-Branch Library Management System | `library-management.webp` |
+| Thanaweya Online | `thanaweya-online.webp` |
+| Shipping Company Platform | `shipping-platform.webp` |
+| Social Media Platform | `social-platform.webp` |
+| E-commerce Store | `ecommerce-store.webp` |
 
 The `.project__image` class already applies the same `16 / 10` aspect ratio and `object-fit: cover` used by the placeholders.
